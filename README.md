@@ -2,7 +2,7 @@
 
 > ⚠️ **Personal use only.** Not for use with Respondus LockDown Browser or any other exam-proctoring or testing software, or to gain an unfair advantage on any exam or assessment.
 
-ChatGPT in a floating window that stays on top of everything and never appears in screenshots or screen recordings. Press **⌃⌥H** to show or hide it.
+ChatGPT in a floating window that stays on top of everything and never appears in screenshots or screen recordings. Press **⌃⌥H** to show or hide it, or **⌃⌥M** to drop a screenshot of your screen straight into the ChatGPT message box.
 
 ## Download
 
@@ -14,6 +14,11 @@ ChatGPT in a floating window that stays on top of everything and never appears i
 3. Double-click **AnswerPanel Pro** in Downloads to open it. No admin or password needed.
 
 macOS 14 or later — Apple silicon and Intel.
+
+## Shortcuts
+
+- **⌃⌥H** — show or hide the panel.
+- **⌃⌥M** — take a screenshot and add it to the ChatGPT message box (the panel itself is never in the shot). The first time, macOS asks to allow Screen Recording — grant it, then press ⌃⌥M again.
 
 ## Unlocking
 
