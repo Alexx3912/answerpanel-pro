@@ -2,7 +2,7 @@
 
 > ⚠️ **Personal use only.** Not for use with Respondus LockDown Browser or any other exam-proctoring or testing software, or to gain an unfair advantage on any exam or assessment.
 
-ChatGPT in a floating window that stays on top of everything and never appears in screenshots or screen recordings. Press **⌃⌥H** to show or hide it, or **⌃⌥M** to drop a screenshot of your screen straight into the ChatGPT message box.
+**ChatGPT or Claude** in a floating window that stays on top of everything and never appears in screenshots or screen recordings. Press **⌃⌥H** to show or hide it, **⌃⌥C** to switch between ChatGPT and Claude, or **⌃⌥M** to drop a screenshot of your screen straight into the message box.
 
 ## Download
 
@@ -18,7 +18,8 @@ macOS 14 or later — Apple silicon and Intel.
 ## Shortcuts
 
 - **⌃⌥H** — show or hide the panel.
-- **⌃⌥M** — take a screenshot and add it to the ChatGPT message box (the panel itself is never in the shot). The first time, macOS asks to allow Screen Recording — grant it, then press ⌃⌥M again.
+- **⌃⌥C** — switch between ChatGPT and Claude (also the ⇄ button in the panel's top bar). Your choice is remembered.
+- **⌃⌥M** — take a screenshot and add it to the message box (the panel itself is never in the shot). The first time, macOS asks to allow Screen Recording — grant it, then press ⌃⌥M again.
 
 ## Unlocking
 
