@@ -1,4 +1,4 @@
-# AnswerPanel Pro
+# Ghost
 
 > ⚠️ **Personal use only.** Not for use with Respondus LockDown Browser or any other exam-proctoring or testing software, or to gain an unfair advantage on any exam or assessment.
 
@@ -6,12 +6,12 @@
 
 ## Download
 
-1. Get **AnswerPanelPro.dmg** from the **[Releases page](https://github.com/Alexx3912/answerpanel-pro/releases/latest)**, open it, and drag **AnswerPanel Pro** into your **Downloads** folder.
+1. Get **Ghost.dmg** from the **[Releases page](https://github.com/Alexx3912/ghost/releases/latest)**, open it, and drag **Ghost** into your **Downloads** folder.
 2. Open **Terminal** (press Command-Space, type `Terminal`, press Return), paste this, and press Return:
    ```
-   xattr -dr com.apple.quarantine ~/Downloads/"AnswerPanel Pro.app"
+   xattr -dr com.apple.quarantine ~/Downloads/Ghost.app
    ```
-3. Double-click **AnswerPanel Pro** in Downloads to open it. No admin or password needed.
+3. Double-click **Ghost** in Downloads to open it. No admin or password needed.
 
 macOS 14 or later — Apple silicon and Intel.
 
